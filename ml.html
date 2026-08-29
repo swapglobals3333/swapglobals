@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A plain-language guide to what machine learning is and the seven types worth knowing, from Swap Globals." />
+  <title>Understanding machine learning — Swap Globals</title>
+  <link rel="icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="" />
+        <span>Swap Globals</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+        <span></span>
+      </button>
+
+      <nav class="nav" id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="ml.html" aria-current="page">ML course</a>
+        <a href="https://www.youtube.com/@SWAP-GLOBALS" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn" href="contact.html">Talk to us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="wrap">
+        <span class="label">Guide · Free to read</span>
+        <h1 class="display">Understanding machine learning.</h1>
+        <p class="lede">What it actually is, why data matters more than the model, and the seven types worth knowing before your review.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <article class="article">
+
+          <h2>What machine learning is, in plain words</h2>
+          <p>Machine learning teaches a computer to make predictions or decisions by finding patterns in data, instead of following rules someone wrote by hand.</p>
+          <p>Think of teaching a student. You show them examples, they work out the pattern, and later they apply it to a situation they have never seen. The machine does the same thing, only the examples are rows in a file.</p>
+
+          <h2>Why the data matters more than the model</h2>
+          <p>Data is the experience the machine learns from. Well-labelled, representative data produces a useful model. Messy or one-sided data produces a confident, wrong one — and no amount of tuning fixes that.</p>
+          <p>Most datasets are a table: each row is one example, each column is a feature the model can learn from. Here is the shape of a small one.</p>
+
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">id</th>
+                <th scope="col">age</th>
+                <th scope="col">salary</th>
+                <th scope="col">education</th>
+                <th scope="col">purchased</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>29</td><td>52,000</td><td>Bachelor</td><td>Yes</td></tr>
+              <tr><td>2</td><td>45</td><td>85,000</td><td>Master</td><td>No</td></tr>
+              <tr><td>3</td><td>37</td><td>61,000</td><td>Diploma</td><td>Yes</td></tr>
+            </tbody>
+          </table>
+
+          <p>The last column is what you are trying to predict. The rest are what the model gets to look at.</p>
+
+          <h2>The seven types</h2>
+          <ul class="terms">
+            <li>
+              <h3 class="h3">Supervised learning</h3>
+              <p>The machine learns from examples that include both the input and the correct answer. Learning with a teacher. Used for classification (is this email spam?) and regression (what will this house sell for?).</p>
+            </li>
+            <li>
+              <h3 class="h3">Unsupervised learning</h3>
+              <p>Only inputs, no answers. The machine has to find the structure itself — grouping similar customers, or simplifying data while keeping what matters.</p>
+            </li>
+            <li>
+              <h3 class="h3">Semi-supervised learning</h3>
+              <p>A small amount of labelled data plus a large amount of unlabelled data. Useful when labelling is expensive but raw data is easy to collect.</p>
+            </li>
+            <li>
+              <h3 class="h3">Reinforcement learning</h3>
+              <p>The machine acts in an environment and gets rewards or penalties back. Like training a dog with treats. Common in robotics, games and control systems.</p>
+            </li>
+            <li>
+              <h3 class="h3">Self-supervised learning</h3>
+              <p>The model creates its own labels from the data — hide part of the input, predict the hidden part. This is how most large language and vision models are pretrained.</p>
+            </li>
+            <li>
+              <h3 class="h3">Deep learning</h3>
+              <p>Multi-layered neural networks that learn complex patterns. Not a separate category so much as a technique you can apply inside any of the above. It wins when data and compute are plentiful.</p>
+            </li>
+            <li>
+              <h3 class="h3">Transfer learning</h3>
+              <p>Take a model trained on one task and reuse it as the starting point for a related one. It saves time and data because the generic features are already learned.</p>
+            </li>
+          </ul>
+
+          <h2>Which one to pick</h2>
+          <p>Start from what you have. Labelled examples means supervised. No labels means unsupervised or self-supervised. A problem involving a sequence of decisions means reinforcement. Anything involving images, audio or text usually means deep learning or transfer learning.</p>
+
+          <p class="pull">Good machine learning is roughly 80% data and 20% modelling. Collect, clean and understand your data first.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <span class="label">Build it</span>
+        <h2 class="h2">Want an ML project built and published?</h2>
+        <p>We build the project, write the report and take the paper through IEEE conference or Scopus indexed journal submission.</p>
+        <a class="btn btn--light" href="projects.html">See packages</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4 class="h3">Swap Globals</h4>
+          <p class="small" style="max-width:32ch;">Final year and M.Tech projects, documentation and research publication support.</p>
+        </div>
+        <div>
+          <h4 class="label">Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="ml.html">ML course</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="label">Elsewhere</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.youtube.com/@SWAP-GLOBALS" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/company/107479995/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/swapglobals_education" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        <span class="label">&copy; 2025 Swap Globals</span>
+        <a class="label" href="mailto:swapglobals@gmail.com">swapglobals@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
