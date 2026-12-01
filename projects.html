@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="fx-bg" aria-hidden="true"><span class="orb orb--a"></span><span class="orb orb--b"></span><span class="orb orb--c"></span><div class="grid-floor"></div></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -37,6 +39,7 @@
   <main>
 
     <section class="hero">
+      <canvas class="hero-globe" aria-hidden="true"></canvas>
       <div class="wrap">
         <span class="label">Packages</span>
         <h1 class="display">Pick what you need to submit.</h1>
@@ -54,13 +57,12 @@
 
         <div class="packages reveal">
 
-          <article class="package package--featured">
+          <article data-tilt class="package package--featured">
             <div class="package-head">
               <h3 class="h3">Complete Project Package</h3>
               <span class="package-tag">Full stack</span>
             </div>
             <p class="package-sub">Everything your college asks for, end to end.</p>
-            <p class="price">&#8377;25,000<span class="price-note">One time · All inclusive</span></p>
             <hr class="rule" />
             <ul class="includes">
               <li>Fully working project set up and running on localhost</li>
@@ -74,12 +76,11 @@
             <a class="btn" href="contact.html">Request this package</a>
           </article>
 
-          <article class="package">
+          <article data-tilt class="package">
             <div class="package-head">
               <h3 class="h3">IEEE Conference Paper</h3>
             </div>
             <p class="package-sub">Publication support with authorship sharing.</p>
-            <p class="price">&#8377;15,000<span class="price-note">Per paper · Authorship shared</span></p>
             <hr class="rule" />
             <ul class="includes">
               <li>Paper written and formatted to the IEEE template</li>
@@ -93,12 +94,11 @@
             <a class="btn btn--ghost" href="contact.html">Request this package</a>
           </article>
 
-          <article class="package">
+          <article data-tilt class="package">
             <div class="package-head">
               <h3 class="h3">Scopus Indexed Publication</h3>
             </div>
             <p class="package-sub">Journal publication with author sharing.</p>
-            <p class="price price--request">Price on request<span class="price-note">Varies by journal and timeline</span></p>
             <hr class="rule" />
             <ul class="includes">
               <li>Journal shortlisted from the active Scopus indexed list</li>
@@ -126,7 +126,7 @@
 
         <div class="support reveal">
 
-          <div class="support-group">
+          <div data-tilt class="support-group">
             <h3 class="h3">Project development</h3>
             <ul>
               <li>Built from scratch on your chosen topic</li>
@@ -138,7 +138,7 @@
             </ul>
           </div>
 
-          <div class="support-group">
+          <div data-tilt class="support-group">
             <h3 class="h3">Documentation</h3>
             <ul>
               <li>Full report in your college format</li>
@@ -150,7 +150,7 @@
             </ul>
           </div>
 
-          <div class="support-group">
+          <div data-tilt class="support-group">
             <h3 class="h3">Publication</h3>
             <ul>
               <li>IEEE conference paper writing and formatting</li>
@@ -163,7 +163,7 @@
             </ul>
           </div>
 
-          <div class="support-group">
+          <div data-tilt class="support-group">
             <h3 class="h3">After delivery</h3>
             <ul>
               <li>Installation help on your own laptop</li>
@@ -241,7 +241,7 @@
       <div class="wrap">
         <span class="label">Next step</span>
         <h2 class="h2">Tell us your topic and your deadline.</h2>
-        <p>Send the project title and your submission date. We will confirm what it costs and how long it takes — usually the same day.</p>
+        <p>Send the project title and your submission date. We will send you a quote and a timeline — usually the same day.</p>
         <a class="btn btn--light" href="contact.html">Talk to us</a>
       </div>
     </section>

@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="fx-bg" aria-hidden="true"><span class="orb orb--a"></span><span class="orb orb--b"></span><span class="orb orb--c"></span><div class="grid-floor"></div></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -38,6 +40,7 @@
 
     <!-- Hero -->
     <section class="hero">
+      <canvas class="hero-globe" aria-hidden="true"></canvas>
       <div class="wrap">
         <span class="label">Projects · Reports · IEEE &amp; Scopus publication</span>
         <h1 class="display">Everything you have to submit, built for you.</h1>
@@ -49,6 +52,13 @@
       </div>
     </section>
 
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Machine learning</span><span>Django</span><span>IEEE conference</span><span>Scopus indexed</span><span>Deep learning</span><span>Reports</span><span>Viva prep</span><span>M.Tech</span>
+        <span>Machine learning</span><span>Django</span><span>IEEE conference</span><span>Scopus indexed</span><span>Deep learning</span><span>Reports</span><span>Viva prep</span><span>M.Tech</span>
+      </div>
+    </div>
+
     <!-- 01 What ships -->
     <section class="section">
       <div class="wrap">
@@ -58,32 +68,32 @@
         </div>
 
         <ul class="manifest reveal">
-          <li>
+          <li data-tilt>
             <span class="num">01</span>
             <h3 class="h3">Working project</h3>
             <p>Set up and running on localhost, tested before it reaches you.</p>
           </li>
-          <li>
+          <li data-tilt>
             <span class="num">02</span>
             <h3 class="h3">Source code</h3>
             <p>Commented, with install and run instructions you can follow.</p>
           </li>
-          <li>
+          <li data-tilt>
             <span class="num">03</span>
             <h3 class="h3">Project report</h3>
             <p>Abstract, literature survey, design, results, conclusion.</p>
           </li>
-          <li>
+          <li data-tilt>
             <span class="num">04</span>
             <h3 class="h3">Presentation</h3>
             <p>Slides built from your project, ready for the review panel.</p>
           </li>
-          <li>
+          <li data-tilt>
             <span class="num">05</span>
             <h3 class="h3">Research paper</h3>
             <p>Written to IEEE or journal format, submitted on your behalf.</p>
           </li>
-          <li>
+          <li data-tilt>
             <span class="num">06</span>
             <h3 class="h3">Viva preparation</h3>
             <p>A walkthrough of your own code so you can defend it.</p>
@@ -101,13 +111,12 @@
         </div>
 
         <div class="packages reveal">
-          <article class="package package--featured">
+          <article data-tilt class="package package--featured">
             <div class="package-head">
               <h3 class="h3">Complete Project Package</h3>
               <span class="package-tag">Full stack</span>
             </div>
             <p class="package-sub">Project, report, PPT and IEEE paper together.</p>
-            <p class="price">&#8377;25,000<span class="price-note">One time · All inclusive</span></p>
             <hr class="rule" />
             <ul class="includes">
               <li>Working project on localhost</li>
@@ -118,12 +127,11 @@
             <a class="btn" href="projects.html">See what's included</a>
           </article>
 
-          <article class="package">
+          <article data-tilt class="package">
             <div class="package-head">
               <h3 class="h3">IEEE Conference Paper</h3>
             </div>
             <p class="package-sub">Publication support with authorship sharing.</p>
-            <p class="price">&#8377;15,000<span class="price-note">Per paper · Authorship shared</span></p>
             <hr class="rule" />
             <ul class="includes">
               <li>Written to the IEEE template</li>
@@ -134,12 +142,11 @@
             <a class="btn btn--ghost" href="projects.html">See what's included</a>
           </article>
 
-          <article class="package">
+          <article data-tilt class="package">
             <div class="package-head">
               <h3 class="h3">Scopus Indexed Publication</h3>
             </div>
             <p class="package-sub">Journal publication with author sharing.</p>
-            <p class="price price--request">Price on request<span class="price-note">Varies by journal and timeline</span></p>
             <hr class="rule" />
             <ul class="includes">
               <li>Journal picked from the active Scopus list</li>
@@ -176,7 +183,7 @@
       <div class="wrap">
         <span class="label">Next step</span>
         <h2 class="h2">Tell us your topic and your deadline.</h2>
-        <p>Send the project title and your submission date. We will confirm whether it is doable, what it costs, and how long it takes — usually the same day.</p>
+        <p>Send the project title and your submission date. We will confirm whether it is doable, send you a quote, and tell you how long it takes — usually the same day.</p>
         <a class="btn btn--light" href="contact.html">Talk to us</a>
       </div>
     </section>
